@@ -50,7 +50,8 @@ PR opened / push to main
 ## Local development
 
 ```bash
-cd projects/p02-cicd-pipeline
+git clone https://github.com/hassanelsherif/secure-cicd-pipeline.git
+cd secure-cicd-pipeline
 
 # Install app dependencies
 cd app && npm install && cd ..

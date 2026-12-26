@@ -3,7 +3,7 @@
 ## Local development
 
 ```bash
-cd projects/p02-cicd-pipeline/app
+cd secure-cicd-pipeline/app
 npm install
 npm test          # run unit tests
 npm run lint      # lint check
@@ -14,7 +14,7 @@ curl http://localhost:3001/health
 ## Build and run Docker image locally
 
 ```bash
-cd projects/p02-cicd-pipeline/app
+cd secure-cicd-pipeline/app
 docker build -t p02-app:local .
 docker run -d --name p02-app -p 3001:3001 p02-app:local
 curl http://localhost:3001/health
